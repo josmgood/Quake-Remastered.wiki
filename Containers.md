@@ -1,13 +1,13 @@
 <h3>Containers</h3>
 ***
 - Array
- - QVector
- - QStack
- - QArray
- - QString
+ - Vector
+ - Stack
+ - Array
+ - String
 - List
- - QForwardList
- - QList
+ - ForwardList
+ - List
 - Hash
- - QHashString
+ - HashString
 
